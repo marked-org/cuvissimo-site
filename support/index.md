@@ -12,31 +12,31 @@ Android) et la version de l'app (affichée dans les Réglages).
 
 ## Common questions · Questions fréquentes
 
-**Restore Encave Lifetime on a new device.** Open Settings › Encave Lifetime and
+**Restore Cuvissimo Lifetime on a new device.** Open Settings › Cuvissimo Lifetime and
 tap **Restore Purchases**, signed in with the same App Store account (Family
 Sharing works too). Your cellar comes back from sync or from a backup
 (Settings › Data).
 
-**Restaurer Encave à vie sur un nouvel appareil.** Ouvrez Réglages › Encave à vie
+**Restaurer Cuvissimo à vie sur un nouvel appareil.** Ouvrez Réglages › Cuvissimo à vie
 et touchez **Restaurer les achats**, avec le même compte App Store (le partage
 familial fonctionne aussi). Votre cave revient par la synchronisation ou depuis
 une sauvegarde (Réglages › Données).
 
-**After the trial, without Encave Lifetime.** Nothing is deleted: you can still
+**After the trial, without Cuvissimo Lifetime.** Nothing is deleted: you can still
 see, search, export and sync your cellar, open a bottle and write your
-tastings. Adding or changing bottles and storage needs Encave Lifetime.
+tastings. Adding or changing bottles and storage needs Cuvissimo Lifetime.
 
-**Après l'essai, sans Encave à vie.** Rien n'est effacé : vous pouvez toujours
+**Après l'essai, sans Cuvissimo à vie.** Rien n'est effacé : vous pouvez toujours
 voir, chercher, exporter et synchroniser votre cave, ouvrir une bouteille et
 écrire vos dégustations. Ajouter ou modifier des bouteilles et des rangements
-demande Encave à vie.
+demande Cuvissimo à vie.
 
-**Encave AI does not answer.** Settings › AI › Encave AI › **Test Connection**
-says whether Encave AI's server answers. If it is down, your own keys and Apple
+**Cuvissimo AI does not answer.** Settings › AI › Cuvissimo AI › **Test Connection**
+says whether Cuvissimo AI's server answers. If it is down, your own keys and Apple
 Intelligence still work, and so does everything else in the app.
 
-**Encave AI ne répond pas.** Réglages › IA › Encave AI › **Tester la connexion**
-dit si le serveur d'Encave AI répond. S'il est indisponible, vos propres clés et
+**Cuvissimo AI ne répond pas.** Réglages › IA › Cuvissimo AI › **Tester la connexion**
+dit si le serveur de Cuvissimo AI répond. S'il est indisponible, vos propres clés et
 Apple Intelligence fonctionnent toujours, comme tout le reste de l'app.
 
 **Refunds.** Purchases are made with Apple or Google: ask them for a refund

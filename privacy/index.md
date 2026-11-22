@@ -10,20 +10,20 @@ with any change to what the apps send. -->
 
 Effective date: November 18, 2026
 
-Encave is a wine cellar app for iPhone, iPad, Mac and Android. This policy
-covers those apps. In short: **the developer of Encave collects nothing about you or your cellar.**
+Cuvissimo is a wine cellar app for iPhone, iPad, Mac and Android. This policy
+covers those apps. In short: **the developer of Cuvissimo collects nothing about you or your cellar.**
 There is no account, no analytics, no advertising, no tracking and no
 third-party SDK (except Google ML Kit on Android if you turn it on, Google
-Play Integrity on Android for Encave AI's free credits, and the stores' own
-purchase systems for Encave Lifetime, below). The one server
-the developer runs is Encave AI's, used only if you use Encave AI: it receives
+Play Integrity on Android for Cuvissimo AI's free credits, and the stores' own
+purchase systems for Cuvissimo Lifetime, below). The one server
+the developer runs is Cuvissimo AI's, used only if you use Cuvissimo AI: it receives
 information about a wine, never your cellar, and keeps nothing personal.
 
 ### What stays on your device
 
 Your cellar (wines, bottles, storage, the Journal, prices, places, notes), its
-photos and documents, and your settings are kept in Encave's own storage on
-your device. Encave does not add encryption of its own to these files; they
+photos and documents, and your settings are kept in Cuvissimo's own storage on
+your device. Cuvissimo does not add encryption of its own to these files; they
 are protected by the device:
 
 - **iPhone and iPad**: iOS encrypts them (data protection, available after
@@ -31,7 +31,7 @@ are protected by the device:
   you make (iCloud Backup or a computer), as for any app.
 - **Mac**: they are in the app's sandboxed container, encrypted when FileVault
   is on, and part of your Time Machine backups if you use it.
-- **Android**: Android encrypts the app's private storage. Encave leaves them
+- **Android**: Android encrypts the app's private storage. Cuvissimo leaves them
   out of Google's cloud backups; they move to a new phone only with a direct
   device-to-device transfer.
 
@@ -48,33 +48,33 @@ connection's server, and adds them only if you say Add.
 
 The aroma game's guesses and scores ("Guess the aromas", "My palate") stay on
 the device that played: they are never synced, not even with people sharing
-your cellar, and are left out of Encave's backups and exports and of Android's
+your cellar, and are left out of Cuvissimo's backups and exports and of Android's
 backups and device transfer.
 
 What your AI requests cost (AI Spending in Settings › AI, and in Insights on
 iPhone, iPad and Mac: the date,
 purpose, model, tokens and cost of each request, the last 2,000 for twelve months
 at most) is recorded on the device that made them only: never synced, exported,
-put in Encave's backups or in the device's backups. Reading the credit left on
+put in Cuvissimo's backups or in the device's backups. Reading the credit left on
 an OpenRouter key sends that key to OpenRouter only, as its requests do.
 
 The words you tap among the Cellar's "In the mood for…" words (so the ones you use
 most grow a little) stay on the device too, the last 200 for six months at most:
-never synced, exported or put in Encave's backups.
+never synced, exported or put in Cuvissimo's backups.
 
-The camera is used inside Encave for Add's scanner (the label photo, and the
+The camera is used inside Cuvissimo for Add's scanner (the label photo, and the
 bottle's barcode and a shared wine's QR code, read on the device) and for the
 pairing code; on Android, other photos (another side of the bottle, a document)
-are taken with the device's camera app, which hands the photo to Encave.
+are taken with the device's camera app, which hands the photo to Cuvissimo.
 
 **Reading the label's text on Android** (off by default). If you turn on **Read
 label text on this phone** (Settings › AI label recognition), Google ML Kit, a
-library from Google built into Encave for Android, reads the text of a label photo
+library from Google built into Cuvissimo for Android, reads the text of a label photo
 on the phone to fill in the name, producer, vintage and appellation. The photo and
 its text never leave the phone for this. While it is on, ML Kit sends Google, over
 HTTPS, for its diagnostics and usage statistics: the device's manufacturer, model,
 Android version and build and its machine learning hardware; the app's package name
-and version; an identifier of this installation of Encave (not meant to identify you
+and version; an identifier of this installation of Cuvissimo (not meant to identify you
 or the phone); and how ML Kit is used (when it starts and reads, how long it takes,
 the images' size and format, its version, error codes). Google says it does not pass
 this on to third parties ([ML Kit's data disclosure](https://developers.google.com/ml-kit/android-data-disclosure));
@@ -92,7 +92,7 @@ iOS 27 or macOS 27): nothing about them leaves the device.
 Prepare an Evening Request (Shortcuts) and Share an Evening Request (Android,
 in Tonight) only hand a text to you: a request for an evening's selection with
 your bottles and their positions, without prices, notes or places of purchase.
-Encave sends nothing; if you pass it to an assistant app such as Claude, it
+Cuvissimo sends nothing; if you pass it to an assistant app such as Claude, it
 leaves the device through that app, under its privacy policy, by your choice.
 
 Share This Wine (iPhone, iPad, Mac and Android) makes a QR code and a link on the
@@ -109,23 +109,23 @@ in a folder shared only with its widgets: counts of bottles, and the names,
 vintages, producers and positions of tonight's bottle and of the first wines to
 drink soon. They never read the cellar, keys or notes, and use no network. The
 lock screen widgets show what you choose to place there, the wine's name
-included; Encave marks names and positions as private, so iOS hides them while
+included; Cuvissimo marks names and positions as private, so iOS hides them while
 the device is locked when your settings ask for it.
 
 The device also keeps earlier versions of your cellar (one for each of the
 last 7 days it changed, then one a week for 4 weeks), in the same storage.
 
 **Backups are not encrypted.** The weekly backup is **on by default**: once a
-week, Encave makes a ZIP file of your whole cellar, its photos and documents,
-by itself, and keeps the last two on the device. It runs when you open Encave,
+week, Cuvissimo makes a ZIP file of your whole cellar, its photos and documents,
+by itself, and keeps the last two on the device. It runs when you open Cuvissimo,
 and in the background: on iPhone and iPad only while sync away from home is on
 (iOS decides when), on Android once a day. You can turn it off in Settings.
 
-- **iPhone, iPad and Mac**: the weekly backups are in Encave's own Documents
+- **iPhone, iPad and Mac**: the weekly backups are in Cuvissimo's own Documents
   folder (on iPhone and iPad, the Files app shows it under On My iPhone or On
-  My iPad › Encave). They are left out of the device's backups and Time
+  My iPad › Cuvissimo). They are left out of the device's backups and Time
   Machine. On iPhone and iPad, removing the app deletes them.
-- **Android**: the weekly backups are in the shared **Download/Encave**
+- **Android**: the weekly backups are in the shared **Download/Cuvissimo**
   folder. The Files app, apps you allow to access all files, and a computer
   connected by USB can read them. They stay there when you remove the app.
 
@@ -143,13 +143,13 @@ not encrypted either: it goes where you choose to save or share it.
    much they send and, for a WebDAV server or a relay, their IP addresses. The
    device names and models and the cellar stay encrypted. A WebDAV folder on your local
    network may use plain http: the files stay encrypted, but the WebDAV
-   username and password then travel unencrypted on that network, and Encave
+   username and password then travel unencrypted on that network, and Cuvissimo
    warns about it.
    In a shared cellar, the name you give in **Devices › Your Name** syncs with
    the cellar: every device of the cellar shows it with your tastings and
    notes, and so do backups of it. It is encrypted like the rest.
 2. **AI** (nothing is sent until you set up a model). If you set up AI models
-   with your own keys (or a server of your own), Encave sends them
+   with your own keys (or a server of your own), Cuvissimo sends them
    **information about a wine**, directly from your device, whenever it helps
    fill in or check that wine: the label photo when you scan a label or ask to
    complete a wine; the photos of a restaurant's wine list when you ask your AI
@@ -173,7 +173,7 @@ not encrypted either: it goes where you choose to save or share it.
    listed. After you add a wine (unless turned off in Settings › AI) and when
    you tap Search with AI, such a model also looks up its drinking window,
    sent only the wine's name, producer, vintage and appellation; the wine's
-   page names the model and the pages. Through OpenRouter, by default Encave asks it to use
+   page names the model and the pages. Through OpenRouter, by default Cuvissimo asks it to use
    only providers that do not keep or train on the data, unless you turn that
    off. Each service's own privacy policy applies to what it receives. Your
    keys stay on your device: they are never synced, exported or backed up
@@ -185,30 +185,30 @@ not encrypted either: it goes where you choose to save or share it.
    searches the web.
 
    **Studio** (on at first, used only once AI is set up). After you scan a
-   wine, in the background, Encave makes a presentation image of it. If you
+   wine, in the background, Cuvissimo makes a presentation image of it. If you
    allow **Image Generated by AI** and one of your connections has a model
    that makes images (OpenRouter, Google or OpenAI), the label photo (without
    its metadata) goes to the image model you chose, with a reference picture
-   bundled with Encave, to make that image; your key pays for it. If you
+   bundled with Cuvissimo, to make that image; your key pays for it. If you
    allow **Official Image from the Web** and a connection may search the web,
    the model that completes the wine also looks for the official picture of
-   the cuvée on producers' and merchants' sites; Encave downloads it from
+   the cuvée on producers' and merchants' sites; Cuvissimo downloads it from
    that site, from your device (the site sees the request, as for any
    picture), and asks a model that reads images whether it shows the same
    wine as your label photo, sending both. The image kept becomes part of
    your cellar (synced with its photos); pictures from producers and
    merchants are kept for your private use. Nothing else is sent for it.
 3. **Web search** (nothing is sent until you choose a service). If you choose
-   a search service, Encave sends it search terms made from a wine's details
+   a search service, Cuvissimo sends it search terms made from a wine's details
    (producer, name, appellation, vintage, and for a price the bottle size)
    when you search online, look for a price or a picture; you can change the
    terms and search again. The results are read on the device. When you look
-   for a price, Encave then opens the first five result pages from your
+   for a price, Cuvissimo then opens the first five result pages from your
    device and reads the bottle's price on them, on the device. Those sites
    see your IP address, the page asked for and the app's name and version (on
    Apple devices, also the system version and your preferred languages, which
    the system sends); no cookies, stored passwords or referring page are
-   sent. Each search opens its own connections, closed after it. Encave
+   sent. Each search opens its own connections, closed after it. Cuvissimo
    refuses pages whose name leads to your device or your local network. When
    you search pictures, the thumbnails and the picture you pick are
    downloaded from the sites that host them, which see the request (pictures
@@ -225,22 +225,22 @@ and no identifier of you or your device; like any connection, the service
 sees your IP address.
 
 Plain HTTP is used only for a server on your local network, including a name
-on your home network (such as a `.local` name): Encave then connects only to a
+on your home network (such as a `.local` name): Cuvissimo then connects only to a
 local address of that name, never to an address outside your network, and
 refuses a name that has none. Such a connection never goes through a proxy set
 up on the device. Everything else uses HTTPS. Links (the website, this
 policy, a search result) open in your browser.
 
-### Encave AI, the developer's server
+### Cuvissimo AI, the developer's server
 
-Encave AI is the AI that works without keys of your own, paid with credits. It
+Cuvissimo AI is the AI that works without keys of your own, paid with credits. It
 is used only while its switch is on in **Settings › AI** (until you touch that
 switch, only when no AI of your own can answer). With your own keys on, they
-are asked first and Encave AI only when they cannot answer.
+are asked first and Cuvissimo AI only when they cannot answer.
 
 - **What is sent**: the same information about a wine as for your own AI
   (above): the label photo, wine list photos you scan, and the wine's details,
-  sent over HTTPS (TLS 1.3) to Encave's server. The server passes the request on
+  sent over HTTPS (TLS 1.3) to Cuvissimo's server. The server passes the request on
   to the AI provider through OpenRouter, asking it to use only providers that
   keep nothing and train on nothing. Your cellar, prices paid, places, notes,
   names and contacts are never sent.
@@ -260,18 +260,18 @@ are asked first and Encave AI only when they cannot answer.
 - **Troubleshooting, anonymous**: for each request, the server notes its kind
   (label, details…), the AI model and provider, whether it worked or the error,
   how long it took and its size in tokens. Never the wallet, an address or the
-  content. These notes are deleted after 7 days (30 days while Encave is in beta).
+  content. These notes are deleted after 7 days (30 days while Cuvissimo is in beta).
 - **During the beta (TestFlight only)**: to reproduce problems and choose the best
   AI models, the server also keeps the requests of TestFlight installs and the AI's
   answers: the label photos (with their metadata, such as location, removed), the
-  wine's details as sent, and the answer. When a TestFlight install with an Encave AI
+  wine's details as sent, and the answer. When a TestFlight install with a Cuvissimo AI
   wallet reads a wine list on the device, it also sends the list's photos (without
   their metadata), the text the device recognised and the wines it read, kept the
   same way to improve the reading. They are not tied to your wallet and are
   deleted after 30 days. App Store installs are never kept.
 - **The free credits, once per device**: to give them only once, the app asks
   the system to vouch for it, only when your wallet is made:
-  - **Apple**: Apple's DeviceCheck (Apple keeps two bits per device for Encave;
+  - **Apple**: Apple's DeviceCheck (Apple keeps two bits per device for Cuvissimo;
     the server sets one to say "free credits given") and the App Store's signed
     proof that the app was installed from the App Store or TestFlight.
   - **Android**: Google Play Integrity. Google Play checks that the app and the
@@ -283,14 +283,14 @@ are asked first and Encave AI only when they cannot answer.
 
   Neither check involves your cellar.
 
-### Encave Lifetime and the free trial
+### Cuvissimo Lifetime and the free trial
 
-Encave can be tried for free for 14 days; Encave Lifetime is then bought once,
+Cuvissimo can be tried for free for 14 days; Cuvissimo Lifetime is then bought once,
 in the app, with no subscription. The trial and the purchase go through the
 App Store (Apple's in-app purchase) or Google Play (Google Play Billing), under
 their policies: Apple or Google take the payment and tell the app what your
 store account owns. The app reads this on the device. It is never sent to the
-developer or to Encave AI's server, and never synced: each device asks its own
+developer or to Cuvissimo AI's server, and never synced: each device asks its own
 store. On Android, the date the trial started is kept on the device only. From
 Apple and Google, the developer receives only sales reports (how many, how
 much, by country), never who bought.
@@ -300,11 +300,11 @@ much, by country), never who bought.
 Apple and Google may give developers crash reports and usage statistics from
 users who allowed it in the system settings (for example "Share with App
 Developers"). Those are collected by Apple or Google under their policies, not
-by Encave, and hold no cellar data.
+by Cuvissimo, and hold no cellar data.
 
 ### Children
 
-Encave is about wine and is not meant for children.
+Cuvissimo is about wine and is not meant for children.
 
 ### Your rights
 
@@ -313,10 +313,10 @@ delete on the developer's side. You can export, delete and restore your data at
 any time in the app. **Erase all data** empties the cellar (on your other
 devices too, if they sync with this one) and, unless you turn off **Also erase
 previous versions and backups**, the earlier versions and the weekly backups
-Encave made on the device (on Android, the files it wrote itself in
-Download/Encave); files you exported or saved elsewhere are never touched. On iPhone, iPad and
-Android, removing the app deletes what Encave keeps in its own storage, but not
-the weekly backups in Android's Download/Encave folder: delete them in the
+Cuvissimo made on the device (on Android, the files it wrote itself in
+Download/Cuvissimo); files you exported or saved elsewhere are never touched. On iPhone, iPad and
+Android, removing the app deletes what Cuvissimo keeps in its own storage, but not
+the weekly backups in Android's Download/Cuvissimo folder: delete them in the
 Files app. On a Mac, the app's container stays until you delete it. Backups you
 saved elsewhere stay where you put them. For the storage, AI or search service you choose, their
 own policies apply.
@@ -330,20 +330,20 @@ Changes to this policy are published here, with the date above. Questions: write
 
 Date d'effet : 18 novembre 2026
 
-Encave est une app de cave à vin pour iPhone, iPad, Mac et Android. Cette
-politique couvre ces apps. En bref : **le développeur d'Encave ne collecte rien sur vous ni sur
+Cuvissimo est une app de cave à vin pour iPhone, iPad, Mac et Android. Cette
+politique couvre ces apps. En bref : **le développeur de Cuvissimo ne collecte rien sur vous ni sur
 votre cave.** Pas de compte, pas de mesure d'audience, pas de publicité, pas de
 pistage ni de SDK tiers (sauf Google ML Kit sur Android si vous l'activez, et
-Google Play Integrity sur Android pour les crédits offerts d'Encave AI, et le
-système d'achat des stores pour Encave à vie, ci-dessous). Le seul serveur exploité par le développeur est celui d'Encave AI,
-utilisé seulement si vous utilisez Encave AI : il reçoit des informations sur un
+Google Play Integrity sur Android pour les crédits offerts de Cuvissimo AI, et le
+système d'achat des stores pour Cuvissimo à vie, ci-dessous). Le seul serveur exploité par le développeur est celui de Cuvissimo AI,
+utilisé seulement si vous utilisez Cuvissimo AI : il reçoit des informations sur un
 vin, jamais votre cave, et ne garde rien de personnel.
 
 ### Ce qui reste sur votre appareil
 
 Votre cave (vins, bouteilles, rangements, le Journal, prix, lieux, notes), ses
 photos et ses documents, ainsi que vos réglages, sont gardés dans le stockage
-propre à Encave sur votre appareil. Encave n'ajoute pas de chiffrement à ces
+propre à Cuvissimo sur votre appareil. Cuvissimo n'ajoute pas de chiffrement à ces
 fichiers ; ils sont protégés par l'appareil :
 
 - **iPhone et iPad** : iOS les chiffre (protection des données, accessibles
@@ -352,7 +352,7 @@ fichiers ; ils sont protégés par l'appareil :
   comme pour toute app.
 - **Mac** : ils sont dans le conteneur isolé de l'app, chiffrés quand FileVault
   est activé, et font partie de vos sauvegardes Time Machine si vous l'utilisez.
-- **Android** : Android chiffre le stockage privé de l'app. Encave les exclut
+- **Android** : Android chiffre le stockage privé de l'app. Cuvissimo les exclut
   des sauvegardes Google dans le cloud ; ils ne passent sur un nouveau
   téléphone que par un transfert direct d'appareil à appareil.
 
@@ -373,32 +373,32 @@ vous choisissez Ajouter.
 Les réponses et les scores du jeu des arômes (« Devinez les arômes », « Mon
 palais ») restent sur l’appareil qui a joué : ils ne sont jamais synchronisés,
 même avec les personnes qui partagent votre cave, et sont exclus des
-sauvegardes et des exports d’Encave ainsi que des sauvegardes et du transfert
+sauvegardes et des exports de Cuvissimo ainsi que des sauvegardes et du transfert
 d’appareil d’Android.
 
 Ce que coûtent vos requêtes d’IA (Dépenses IA dans Réglages › IA, et dans les
 Statistiques sur iPhone, iPad et Mac : la date, l’usage, le modèle, les jetons et le coût de chaque
 requête, les 2 000 dernières sur douze mois au plus) est enregistré sur
 l’appareil qui les a faites seulement : jamais synchronisé, exporté, ni mis dans
-les sauvegardes d’Encave ou de l’appareil. Lire le crédit restant sur une clé
+les sauvegardes de Cuvissimo ou de l’appareil. Lire le crédit restant sur une clé
 OpenRouter n’envoie cette clé qu’à OpenRouter, comme ses requêtes.
 
-L'appareil photo est utilisé dans Encave pour le scanner d'Ajouter (la photo de
+L'appareil photo est utilisé dans Cuvissimo pour le scanner d'Ajouter (la photo de
 l'étiquette, et le code-barres de la bouteille et le code QR d'un vin partagé,
 lus sur l'appareil) et pour le code d'appairage ; sur Android, les autres photos
 (une autre face de la bouteille, un document) sont prises avec l'app appareil
-photo de l'appareil, qui remet la photo à Encave.
+photo de l'appareil, qui remet la photo à Cuvissimo.
 
 **Lecture du texte de l'étiquette sur Android** (désactivée par défaut). Si vous
 activez **Lire le texte de l'étiquette sur ce téléphone** (Réglages › Reconnaissance
-des étiquettes par IA), Google ML Kit, une bibliothèque de Google intégrée à Encave
+des étiquettes par IA), Google ML Kit, une bibliothèque de Google intégrée à Cuvissimo
 pour Android, lit sur le téléphone le texte d'une photo d'étiquette pour remplir le
 nom, le producteur, le millésime et l'appellation. Pour cela, ni la photo ni son
 texte ne quittent le téléphone. Tant que ce réglage est activé, ML Kit envoie à
 Google, en HTTPS, pour ses diagnostics et ses statistiques d'utilisation : le
 fabricant, le modèle, la version et le build d'Android de l'appareil et son matériel
 d'apprentissage automatique ; le nom du paquet et la version de l'app ; un
-identifiant de cette installation d'Encave (qui n'est pas destiné à vous identifier,
+identifiant de cette installation de Cuvissimo (qui n'est pas destiné à vous identifier,
 ni le téléphone) ; et l'usage de ML Kit (ses démarrages et lectures, leur durée, la
 taille et le format des images, sa version, ses codes d'erreur). Selon Google, ces
 données ne sont pas transmises à des tiers ([déclaration de ML Kit](https://developers.google.com/ml-kit/android-data-disclosure)) ;
@@ -418,7 +418,7 @@ iOS 27 ou macOS 27) : rien de ces demandes ne quitte l'appareil.
 Préparer une demande de soirée (Raccourcis) et Partager une demande de soirée
 (Android, dans Ce soir) ne font que vous remettre un texte : une demande de
 sélection pour une soirée avec vos bouteilles et leur position, sans prix,
-notes ni lieux d'achat. Encave n'envoie rien ; si vous le transmettez à une app
+notes ni lieux d'achat. Cuvissimo n'envoie rien ; si vous le transmettez à une app
 d'assistant comme Claude, il quitte l'appareil par cette app, selon sa
 politique de confidentialité, par votre choix.
 
@@ -438,7 +438,7 @@ bouteilles, et les noms, millésimes, producteurs et positions de la bouteille
 de ce soir et des premiers vins à boire bientôt. Ils ne lisent jamais la cave,
 les clés ni les notes, et n'utilisent pas le réseau. Les widgets de l'écran
 verrouillé montrent ce que vous choisissez d'y placer, nom du vin compris ;
-Encave indique les noms et les positions comme privés, pour qu'iOS les masque
+Cuvissimo indique les noms et les positions comme privés, pour qu'iOS les masque
 tant que l'appareil est verrouillé si vos réglages le demandent.
 
 L'appareil garde aussi des versions précédentes de votre cave (une pour
@@ -446,20 +446,20 @@ chacun des 7 derniers jours où elle a changé, puis une par semaine pendant
 4 semaines), dans le même stockage.
 
 **Les sauvegardes ne sont pas chiffrées.** La sauvegarde hebdomadaire est
-**activée par défaut** : une fois par semaine, Encave fait de lui-même un
+**activée par défaut** : une fois par semaine, Cuvissimo fait de lui-même un
 fichier ZIP de toute votre cave, de ses photos et de ses documents, et garde les
-deux derniers sur l'appareil. Elle a lieu quand vous ouvrez Encave, et en
+deux derniers sur l'appareil. Elle a lieu quand vous ouvrez Cuvissimo, et en
 arrière-plan : sur iPhone et iPad seulement tant que la synchronisation loin
 de la maison est activée (iOS décide quand), sur Android une fois par jour.
 Vous pouvez la désactiver dans les réglages.
 
 - **iPhone, iPad et Mac** : les sauvegardes hebdomadaires sont dans le dossier
-  Documents propre à Encave (sur iPhone et iPad, l'app Fichiers l'affiche sous
-  Sur mon iPhone ou Sur mon iPad › Encave). Elles sont exclues des sauvegardes
+  Documents propre à Cuvissimo (sur iPhone et iPad, l'app Fichiers l'affiche sous
+  Sur mon iPhone ou Sur mon iPad › Cuvissimo). Elles sont exclues des sauvegardes
   de l'appareil et de Time Machine. Sur iPhone et iPad, supprimer l'app les
   supprime.
 - **Android** : les sauvegardes hebdomadaires sont dans le dossier partagé
-  **Download/Encave**. L'app Fichiers, les apps que vous autorisez à accéder à
+  **Download/Cuvissimo**. L'app Fichiers, les apps que vous autorisez à accéder à
   tous les fichiers et un ordinateur branché en USB peuvent les lire. Elles y
   restent quand vous supprimez l'app.
 
@@ -480,14 +480,14 @@ choisissez de l'enregistrer ou de le partager.
    leurs adresses IP. Les noms et modèles des appareils et la cave restent chiffrés. Un
    dossier WebDAV de votre réseau local peut utiliser http simple : les
    fichiers restent chiffrés, mais le nom d'utilisateur et le mot de passe
-   WebDAV circulent alors en clair sur ce réseau, et Encave le signale.
+   WebDAV circulent alors en clair sur ce réseau, et Cuvissimo le signale.
    Dans une cave partagée, le nom donné dans **Appareils › Votre nom** se
    synchronise avec la cave : chaque appareil de la cave l'affiche avec vos
    dégustations et vos notes, tout comme les sauvegardes. Il est chiffré
    comme le reste.
 2. **L’IA** (rien n’est envoyé tant que vous n’avez pas configuré de modèle).
    Si vous configurez des modèles d’IA avec vos propres clés (ou un serveur à
-   vous), Encave leur envoie des **informations sur un vin**, directement
+   vous), Cuvissimo leur envoie des **informations sur un vin**, directement
    depuis votre appareil, chaque fois que cela aide à renseigner ou à
    vérifier ce vin : la photo de l’étiquette quand vous scannez une étiquette
    ou demandez de compléter un vin ; les photos de la carte des vins d’un
@@ -517,7 +517,7 @@ choisissez de l'enregistrer ou de le partager.
    Réglages › IA) et quand vous touchez Chercher avec l’IA, un tel modèle
    cherche aussi sa fenêtre de dégustation, en ne recevant que le nom du vin,
    le producteur, le millésime et l’appellation ; la fiche du vin nomme le
-   modèle et les pages. Par OpenRouter, par défaut, Encave demande de
+   modèle et les pages. Par OpenRouter, par défaut, Cuvissimo demande de
    n’utiliser que des fournisseurs qui ne gardent pas les données et ne s’en
    servent pas pour l’entraînement, sauf si vous le désactivez. La politique
    de confidentialité de chaque service s’applique à ce qu’il reçoit. Vos clés
@@ -531,34 +531,34 @@ choisissez de l'enregistrer ou de le partager.
    les conserve pas. Aucun des deux ne cherche sur le web.
 
    **Studio** (activé au départ, utilisé seulement une fois l’IA configurée).
-   Après le scan d’un vin, en arrière-plan, Encave crée une image de
+   Après le scan d’un vin, en arrière-plan, Cuvissimo crée une image de
    présentation de ce vin. Si vous autorisez **Image générée par l’IA** et
    qu’une de vos connexions a un modèle qui crée des images (OpenRouter,
    Google ou OpenAI), la photo de l’étiquette (sans ses métadonnées) est
    envoyée au modèle d’image que vous avez choisi, avec une image de
-   référence fournie avec Encave, pour créer cette image ; votre clé la paie.
+   référence fournie avec Cuvissimo, pour créer cette image ; votre clé la paie.
    Si vous autorisez **Image officielle du web** et qu’une connexion peut
    chercher sur le web, le modèle qui complète le vin cherche aussi l’image
    officielle de la cuvée sur les sites des producteurs et des cavistes ;
-   Encave la télécharge depuis ce site, depuis votre appareil (le site voit
+   Cuvissimo la télécharge depuis ce site, depuis votre appareil (le site voit
    la demande, comme pour toute image), puis demande à un modèle qui lit les
    images si elle montre le même vin que votre photo d’étiquette, en
    envoyant les deux. L’image gardée fait partie de votre cave (synchronisée
    avec ses photos) ; les images des producteurs et des cavistes sont
    gardées pour votre usage privé. Rien d’autre n’est envoyé pour cela.
 3. **La recherche web** (rien n’est envoyé tant que vous n’avez pas choisi de
-   service). Si vous choisissez un service de recherche, Encave lui envoie des
+   service). Si vous choisissez un service de recherche, Cuvissimo lui envoie des
    termes de recherche faits des détails d’un vin (producteur, nom,
    appellation, millésime, et pour un prix la contenance) quand vous cherchez
    en ligne, un prix ou une image ; vous pouvez modifier les termes et
    chercher de nouveau. Les résultats sont lus sur l’appareil. Quand vous
-   cherchez un prix, Encave ouvre ensuite les cinq premières pages de
+   cherchez un prix, Cuvissimo ouvre ensuite les cinq premières pages de
    résultats depuis votre appareil et y lit le prix de la bouteille, sur
    l’appareil. Ces sites voient votre adresse IP, la page demandée et le nom
    et la version de l’app (sur les appareils Apple, aussi la version du
    système et vos langues préférées, que le système envoie) ; aucun cookie,
    mot de passe enregistré ni page de provenance n’est envoyé. Chaque
-   recherche ouvre ses propres connexions, fermées ensuite. Encave refuse les
+   recherche ouvre ses propres connexions, fermées ensuite. Cuvissimo refuse les
    pages dont le nom mène à votre appareil ou à votre réseau local. Quand vous
    cherchez des images, les miniatures et l’image choisie sont téléchargées
    depuis les sites qui les hébergent, qui voient la demande (les images de
@@ -576,25 +576,25 @@ avant l’envoi. Les requêtes ne portent ni cookie ni identifiant de vous ou de
 votre appareil ; comme toute connexion, le service voit votre adresse IP.
 
 Le HTTP non chiffré n'est utilisé que pour un serveur de votre réseau local, y
-compris un nom de votre réseau domestique (comme un nom en `.local`) : Encave ne
+compris un nom de votre réseau domestique (comme un nom en `.local`) : Cuvissimo ne
 se connecte alors qu'à une adresse locale de ce nom, jamais à une adresse hors
 de votre réseau, et refuse un nom qui n'en a aucune. Une telle connexion ne
 passe jamais par un proxy configuré sur l'appareil. Tout le reste passe en
 HTTPS. Les liens (le site, cette politique, un
 résultat de recherche) s'ouvrent dans votre navigateur.
 
-### Encave AI, le serveur du développeur
+### Cuvissimo AI, le serveur du développeur
 
-Encave AI est l'IA qui fonctionne sans clés à vous, payée avec des crédits.
+Cuvissimo AI est l'IA qui fonctionne sans clés à vous, payée avec des crédits.
 Elle n'est utilisée que si son interrupteur est activé dans **Réglages › IA**
 (tant que vous n'y avez pas touché, seulement quand aucune IA à vous ne peut
 répondre). Si vos propres clés sont activées, elles sont demandées d'abord, et
-Encave AI seulement quand elles ne peuvent pas répondre.
+Cuvissimo AI seulement quand elles ne peuvent pas répondre.
 
 - **Ce qui est envoyé** : les mêmes informations sur un vin que pour votre
   propre IA (ci-dessus) : la photo de l'étiquette, les photos d'une carte des
   vins que vous scannez et les détails du vin, envoyés en HTTPS (TLS 1.3) au
-  serveur d'Encave. Le serveur transmet la requête au fournisseur d'IA par
+  serveur de Cuvissimo. Le serveur transmet la requête au fournisseur d'IA par
   OpenRouter, en lui demandant de n'utiliser que des fournisseurs qui ne gardent
   rien et n'entraînent rien. Votre cave, vos prix payés, vos lieux, vos notes,
   noms et contacts ne sont jamais envoyés.
@@ -617,13 +617,13 @@ Encave AI seulement quand elles ne peuvent pas répondre.
 - **Dépannage, anonyme** : pour chaque requête, le serveur note son type
   (étiquette, détails…), le modèle et le fournisseur d'IA, si elle a réussi ou
   l'erreur, sa durée et sa taille en tokens. Jamais le portefeuille, une adresse
-  ni le contenu. Ces notes sont effacées après 7 jours (30 jours tant qu'Encave
+  ni le contenu. Ces notes sont effacées après 7 jours (30 jours tant que Cuvissimo
   est en bêta).
 - **Pendant la bêta (TestFlight seulement)** : pour reproduire les problèmes et
   choisir les meilleurs modèles d'IA, le serveur garde aussi les requêtes des
   installations TestFlight et les réponses de l'IA : les photos d'étiquette (sans
   leurs métadonnées, comme le lieu), les détails du vin envoyés et la réponse.
-  Quand une installation TestFlight avec un portefeuille Encave AI lit une carte
+  Quand une installation TestFlight avec un portefeuille Cuvissimo AI lit une carte
   des vins sur l'appareil, elle envoie aussi les photos de la carte (sans leurs
   métadonnées), le texte reconnu par l'appareil et les vins lus, gardés de la même
   façon pour améliorer la lecture.
@@ -633,7 +633,7 @@ Encave AI seulement quand elles ne peuvent pas répondre.
   qu'une fois, l'app demande au système de se porter garant, seulement quand
   votre portefeuille est créé :
   - **Apple** : DeviceCheck d'Apple (Apple garde deux bits par appareil pour
-    Encave ; le serveur en met un pour dire « crédits offerts ») et la
+    Cuvissimo ; le serveur en met un pour dire « crédits offerts ») et la
     preuve signée par l'App Store que l'app a été installée depuis l'App Store
     ou TestFlight.
   - **Android** : Google Play Integrity. Google Play vérifie que l'app et le
@@ -646,14 +646,14 @@ Encave AI seulement quand elles ne peuvent pas répondre.
 
   Aucune de ces vérifications ne concerne votre cave.
 
-### Encave à vie et l'essai gratuit
+### Cuvissimo à vie et l'essai gratuit
 
-Encave s'essaie gratuitement pendant 14 jours ; Encave à vie s'achète ensuite
+Cuvissimo s'essaie gratuitement pendant 14 jours ; Cuvissimo à vie s'achète ensuite
 une seule fois, dans l'app, sans abonnement. L'essai et l'achat passent par
 l'App Store (l'achat intégré d'Apple) ou Google Play (Google Play Billing),
 selon leurs politiques : Apple ou Google encaissent le paiement et disent à
 l'app ce que votre compte du store possède. L'app le lit sur l'appareil. Ce
-n'est jamais envoyé au développeur ni au serveur d'Encave AI, ni synchronisé :
+n'est jamais envoyé au développeur ni au serveur de Cuvissimo AI, ni synchronisé :
 chaque appareil interroge son propre store. Sur Android, la date de début de
 l'essai reste sur l'appareil. D'Apple et de Google, le développeur ne reçoit
 que des rapports de ventes (combien, quel montant, par pays), jamais qui a
@@ -664,12 +664,12 @@ acheté.
 Apple et Google peuvent transmettre aux développeurs des rapports de plantage
 et des statistiques d'utilisation des utilisateurs qui l'ont autorisé dans les
 réglages du système (par exemple « Partager avec les développeurs d'apps »).
-Ils sont collectés par Apple ou Google selon leurs politiques, pas par Encave,
+Ils sont collectés par Apple ou Google selon leurs politiques, pas par Cuvissimo,
 et ne contiennent aucune donnée de la cave.
 
 ### Enfants
 
-Encave parle de vin et ne s'adresse pas aux enfants.
+Cuvissimo parle de vin et ne s'adresse pas aux enfants.
 
 ### Vos droits
 
@@ -679,11 +679,11 @@ et restaurer vos données dans l'app. **Effacer toutes les données** vide la
 cave (sur vos autres appareils aussi, s’ils se synchronisent avec celui-ci) et,
 sauf si vous désactivez **Effacer aussi les versions précédentes et les
 sauvegardes**, les versions précédentes et les sauvegardes hebdomadaires
-qu’Encave a faites sur l’appareil (sur Android, les fichiers qu’il a écrits
-lui-même dans Download/Encave) ; les fichiers que vous avez exportés ou
+que Cuvissimo a faites sur l’appareil (sur Android, les fichiers qu’il a écrits
+lui-même dans Download/Cuvissimo) ; les fichiers que vous avez exportés ou
 enregistrés ailleurs ne sont jamais touchés. Sur iPhone, iPad et Android,
-supprimer l’app efface ce qu’Encave garde dans son propre stockage, mais pas
-les sauvegardes hebdomadaires du dossier Download/Encave d’Android :
+supprimer l’app efface ce que Cuvissimo garde dans son propre stockage, mais pas
+les sauvegardes hebdomadaires du dossier Download/Cuvissimo d’Android :
 supprimez-les dans l’app Fichiers. Sur Mac, le conteneur de l'app reste jusqu'à ce que vous le supprimiez. Les sauvegardes enregistrées
 ailleurs restent là où vous les avez mises. Pour le stockage, le service d'IA ou
 de recherche que vous choisissez, leurs propres politiques s'appliquent.

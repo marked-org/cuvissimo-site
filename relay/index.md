@@ -1,6 +1,6 @@
-# Encave relay
+# Cuvissimo relay
 
-A small HTTP service that lets Encave devices sync when they are not on the same
+A small HTTP service that lets Cuvissimo devices sync when they are not on the same
 network. It stores encrypted files and nothing else: devices encrypt everything
 before sending it, and the relay never has a key.
 
