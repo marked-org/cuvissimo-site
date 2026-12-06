@@ -1,8 +1,6 @@
 # Terms of use · Conditions d'utilisation
 
-> **DRAFT, NOT YET PUBLISHED · BROUILLON, PAS ENCORE PUBLIÉ.**
-
-Effective date · Date d'effet : **[date of publication · date de publication]**
+Effective date · Date d'effet : 6 December 2026 · 6 décembre 2026
 
 These terms cover the Cuvissimo AI apps (iPhone, iPad, Mac and Android) and the
 online services that go with them. Please read them with the
@@ -24,13 +22,18 @@ d'Apple (Apple Standard EULA). Sur Google Play, les conditions de Google Play
 s'appliquent. Les achats, l'essai de 14 jours, les remboursements et le partage
 familial suivent les règles du magasin où vous avez acheté.
 
-**Cuvissimo Lifetime** unlocks the app on your device for good: one purchase, no
-subscription. The app and your cellar work on the device without any online
+**Cuvissimo Lifetime** unlocks the app on your device for good, in one purchase.
+A **Cuvissimo AI subscription** gives AI credits each month and also unlocks the
+app while it runs; it renews automatically until you cancel it in your App Store
+account settings, at least 24 hours before the end of the period. The app and your cellar work on the device without any online
 service. An online service is needed only for what you choose to use it for, such
 as Cuvissimo AI or sync away from home.
 
-**Cuvissimo à vie** débloque l'app sur votre appareil pour toujours : un seul
-achat, sans abonnement. L'app et votre cave fonctionnent sur l'appareil sans
+**Cuvissimo à vie** débloque l'app sur votre appareil pour toujours, en un seul
+achat. Un **abonnement Cuvissimo AI** donne des crédits d'IA chaque mois et
+débloque aussi l'app tant qu'il court ; il se renouvelle automatiquement jusqu'à
+ce que vous le résiliiez dans les réglages de votre compte App Store, au moins
+24 heures avant la fin de la période. L'app et votre cave fonctionnent sur l'appareil sans
 aucun service en ligne. Un service en ligne n'est nécessaire que pour ce que
 vous choisissez de lui confier, comme Cuvissimo AI ou la synchronisation loin de
 la maison.
@@ -78,7 +81,10 @@ sont pas remboursés, sauf si la loi impérative de votre pays l'exige.
 
 Your cellar, photos, tastings and notes are yours. They stay on your devices, and
 we never hold a copy. The one exception is the encrypted sync files you choose to
-put on a relay, which we cannot read.
+put on a relay, which we cannot read. And if you leave **Help improve label
+reading** on, Cuvissimo AI keeps a few of the label photos it read, mostly failed
+ones, for 30 days, tied to nothing that identifies you (see the
+[privacy policy](../privacy/)).
 
 You can always take all of it out: **Back Up Now** makes a backup file (ZIP) with
 your cellar, photos and documents, and you can export a spreadsheet (CSV). These
@@ -88,7 +94,10 @@ stops.
 Votre cave, vos photos, vos dégustations et vos notes vous appartiennent. Elles
 restent sur vos appareils, et nous n'en gardons jamais de copie. Seule exception :
 les fichiers de synchronisation chiffrés que vous choisissez de déposer sur un
-relais, que nous ne pouvons pas lire.
+relais, que nous ne pouvons pas lire. Et si vous laissez **Aider à améliorer la
+lecture des étiquettes** activé, Cuvissimo AI garde quelques photos d'étiquettes
+qu'il a lues, surtout celles qui ont échoué, pendant 30 jours, sans rien qui vous
+identifie (voir la [politique de confidentialité](../privacy/)).
 
 Vous pouvez toujours tout en sortir : **Sauvegarder maintenant** crée un fichier de
 sauvegarde (ZIP) avec votre cave, vos photos et vos documents, et vous pouvez
