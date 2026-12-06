@@ -53,4 +53,5 @@ sont authentiques ; voir la [politique de confidentialité](privacy/).
 
 - [Support · Assistance](support/): [encave@clearboxhq.com](mailto:encave@clearboxhq.com)
 - [Privacy policy · Politique de confidentialité](privacy/)
+- [Terms of use · Conditions d'utilisation](terms/) (draft · brouillon)
 - [Relay for sync away from home · Relais pour la synchro à distance](relay/)
