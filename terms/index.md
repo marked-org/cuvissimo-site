@@ -1,10 +1,10 @@
 # Terms of use · Conditions d'utilisation
 
 > **DRAFT, NOT YET PUBLISHED · BROUILLON, PAS ENCORE PUBLIÉ.** Parts in
-> **[OWNER TO DECIDE]** are open (unused credits, place of jurisdiction). · Les parties en **[À DÉCIDER PAR LE
-> PROPRIÉTAIRE]** restent à décider.
+> **[OWNER TO DECIDE]** is still open (place of jurisdiction). · Ce qui est en **[À DÉCIDER PAR LE
+> PROPRIÉTAIRE]** reste à décider (for).
 
-Effective date · Date d'effet : **[DATE]**
+Effective date · Date d'effet : **[date of publication · date de publication]**
 
 These terms cover the Cuvissimo AI apps (iPhone, iPad, Mac and Android) and the
 online services that go with them. Please read them with the
@@ -61,15 +61,41 @@ ou votre propre relais.
 Credits pay for Cuvissimo AI only. They are not money and have no value outside
 the app. Free credits are given to try it.
 
-**[OWNER TO DECIDE: what happens to bought credits that are still unused when a
-service stops (for example a refund, or credits kept for another service).]**
+If we stop Cuvissimo AI, the stop is announced at least 6 months ahead, in the
+app and on this site. From the announcement, we no longer sell credit packs or new
+subscriptions. Until the stop, credits stay usable, and subscriptions keep giving
+their monthly credits. Unused credits are not refunded, except where the mandatory
+law of your country requires it.
 
 Les crédits ne servent qu'à Cuvissimo AI. Ce n'est pas de l'argent et ils n'ont
 aucune valeur hors de l'app. Des crédits offerts permettent de l'essayer.
 
-**[À DÉCIDER PAR LE PROPRIÉTAIRE : ce qu'il advient des crédits achetés encore
-inutilisés quand un service s'arrête (par exemple un remboursement, ou des
-crédits conservés pour un autre service).]**
+Si nous arrêtons Cuvissimo AI, l'arrêt est annoncé au moins 6 mois à l'avance, dans
+l'app et sur ce site. Dès l'annonce, nous ne vendons plus de packs de crédits ni de
+nouveaux abonnements. Jusqu'à l'arrêt, les crédits restent utilisables, et les
+abonnements continuent de donner leurs crédits mensuels. Les crédits inutilisés ne
+sont pas remboursés, sauf si la loi impérative de votre pays l'exige.
+
+## Your data belongs to you · Vos données vous appartiennent
+
+Your cellar, photos, tastings and notes are yours. They stay on your devices, and
+we never hold a copy. The one exception is the encrypted sync files you choose to
+put on a relay, which we cannot read.
+
+You can always take all of it out: **Back Up Now** makes a backup file (ZIP) with
+your cellar, photos and documents, and you can export a spreadsheet (CSV). These
+keep working in read-only mode after the trial, and after any online service
+stops.
+
+Votre cave, vos photos, vos dégustations et vos notes vous appartiennent. Elles
+restent sur vos appareils, et nous n'en gardons jamais de copie. Seule exception :
+les fichiers de synchronisation chiffrés que vous choisissez de déposer sur un
+relais, que nous ne pouvons pas lire.
+
+Vous pouvez toujours tout en sortir : **Sauvegarder maintenant** crée un fichier de
+sauvegarde (ZIP) avec votre cave, vos photos et vos documents, et vous pouvez
+exporter un tableur (CSV). Ces fonctions restent disponibles en lecture seule
+après l'essai, et après l'arrêt de tout service en ligne.
 
 ## Warranty and liability · Garantie et responsabilité
 
