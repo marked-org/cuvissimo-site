@@ -8,7 +8,7 @@ with any change to what the apps send. -->
 
 ## English
 
-Effective date: November 18, 2026
+Effective date: December 6, 2026
 
 Cuvissimo is a wine cellar app for iPhone, iPad, Mac and Android. This policy
 covers those apps. In short: **the developer of Cuvissimo collects nothing about you or your cellar.**
@@ -117,7 +117,8 @@ last 7 days it changed, then one a week for 4 weeks), in the same storage.
 
 **Backups are not encrypted.** The weekly backup is **on by default**: once a
 week, Cuvissimo makes a ZIP file of your whole cellar, its photos and documents,
-by itself, and keeps the last two on the device. It runs when you open Cuvissimo,
+by itself, and keeps the last two on the device, or up to four while a damaged
+file is kept aside. It runs when you open Cuvissimo,
 and in the background: on iPhone and iPad only while sync away from home is on
 (iOS decides when), on Android once a day. You can turn it off in Settings.
 
@@ -256,7 +257,16 @@ are asked first and Cuvissimo AI only when they cannot answer.
   signed request (so it cannot be replayed). Outside the beta (below), it keeps **no request content**
   (no photo, no wine, no answer) and **writes no IP address**: addresses are
   only held in memory for a short time to limit abuse. A wallet never used is
-  deleted after 30 days. The server's data is backed up daily on the server.
+  deleted after 30 days. Cloudflare keeps 30 days of the server's database history, to restore it.
+- **Where the server runs**: on Cloudflare (Cloudflare Workers), which hosts it
+  for the developer. Cloudflare's network receives the connection and runs the
+  server's code, which reads the request as described above; the server's data
+  (wallets, balances, counters, the troubleshooting notes and samples below) is
+  stored with Cloudflare in its European Union jurisdiction. The server's code
+  writes no IP address. Cloudflare, as the host, handles IP addresses to route
+  and protect the connection, and may keep them for a short time in its own
+  security records; it acts on the developer's behalf under its data processing
+  terms, and the request logs it offers are turned off for this server.
 - **Troubleshooting, anonymous**: for each request, the server notes its kind
   (label, details…), the AI model and provider, whether it worked or the error,
   how long it took and its size in tokens. Never the wallet, an address or the
@@ -268,7 +278,16 @@ are asked first and Cuvissimo AI only when they cannot answer.
   wallet reads a wine list on the device, it also sends the list's photos (without
   their metadata), the text the device recognised and the wines it read, kept the
   same way to improve the reading. They are not tied to your wallet and are
-  deleted after 30 days. App Store installs are never kept.
+  deleted after 30 days.
+- **Samples from store installs (with your choice)**: to improve label reading, the
+  server also keeps a sample of the requests of App Store and Google Play installs
+  whose user leaves **Help improve label reading** (Settings › AI, on by default,
+  stored on the device only) on: every request that failed, and about 5 % of the
+  others, at most 50 a day. Each is the label or wine list photo without its metadata,
+  the request as sent and the AI's answer. Nothing kept is tied to you: no wallet,
+  account, device ID, address or location. Kept 30 days, then deleted. Cuvissimo AI
+  only uses AI providers that keep nothing and train on nothing. Turn the option off
+  and nothing is kept; builds that do not send your choice are never kept.
 - **The free credits, once per device**: to give them only once, the app asks
   the system to vouch for it, only when your wallet is made:
   - **Apple**: Apple's DeviceCheck (Apple keeps two bits per device for Cuvissimo;
@@ -282,11 +301,21 @@ are asked first and Cuvissimo AI only when they cannot answer.
     If it fails, you get no free credits; nothing else changes.
 
   Neither check involves your cellar.
+- **Buying credits (Apple, from version 2.1)**: Cuvissimo AI's subscriptions and
+  credit packs are bought in the App Store, under Apple's policy. To add the
+  credits, the app sends the server the transaction Apple signed (the product,
+  its dates and Apple's transaction numbers). The server checks Apple's
+  signature and keeps, with your wallet, only a scrambled form (a hash) of the
+  transaction numbers, the product, the credits and the dates of the paid
+  period. Never your Apple account, your name, the price or your country. When
+  a purchase is refunded, the app or Apple tells the server, which takes the
+  credits back.
 
 ### Cuvissimo Lifetime and the free trial
 
-Cuvissimo can be tried for free for 14 days; Cuvissimo Lifetime is then bought once,
-in the app, with no subscription. The trial and the purchase go through the
+Cuvissimo can be tried for free for 14 days; then Cuvissimo Lifetime is bought once,
+in the app, or (from version 2.1) a Cuvissimo AI subscription, above, includes the
+app while it is active. The trial and the purchase go through the
 App Store (Apple's in-app purchase) or Google Play (Google Play Billing), under
 their policies: Apple or Google take the payment and tell the app what your
 store account owns. The app reads this on the device. It is never sent to the
@@ -328,7 +357,7 @@ Changes to this policy are published here, with the date above. Questions: write
 
 ## Français
 
-Date d'effet : 18 novembre 2026
+Date d'effet : 6 décembre 2026
 
 Cuvissimo est une app de cave à vin pour iPhone, iPad, Mac et Android. Cette
 politique couvre ces apps. En bref : **le développeur de Cuvissimo ne collecte rien sur vous ni sur
@@ -612,8 +641,19 @@ Cuvissimo AI seulement quand elles ne peuvent pas répondre.
   (pour qu'elle ne puisse pas être rejouée). Hors bêta (ci-dessous), il ne garde **aucun contenu de
   requête** (ni photo, ni vin, ni réponse) et **n'écrit aucune adresse IP** :
   les adresses ne sont gardées qu'en mémoire, peu de temps, pour limiter les
-  abus. Un portefeuille jamais utilisé est effacé après 30 jours. Les données
-  du serveur sont sauvegardées chaque jour sur le serveur.
+  abus. Un portefeuille jamais utilisé est effacé après 30 jours. Cloudflare
+  garde 30 jours d'historique de la base de données du serveur, pour la restaurer.
+- **Où tourne le serveur** : chez Cloudflare (Cloudflare Workers), qui
+  l'héberge pour le développeur. Le réseau de Cloudflare reçoit la connexion et
+  exécute le code du serveur, qui lit la requête comme décrit ci-dessus ; les
+  données du serveur (portefeuilles, soldes, compteurs, notes de dépannage et
+  échantillons ci-dessous) sont stockées chez Cloudflare, dans sa juridiction de
+  l'Union européenne. Le code du serveur n'écrit aucune adresse IP. Cloudflare,
+  en tant qu'hébergeur, traite les adresses IP pour acheminer et protéger la
+  connexion, et peut les garder peu de temps dans ses propres journaux de
+  sécurité ; il agit pour le compte du développeur selon ses conditions de
+  traitement des données, et les journaux de requêtes qu'il propose sont
+  désactivés pour ce serveur.
 - **Dépannage, anonyme** : pour chaque requête, le serveur note son type
   (étiquette, détails…), le modèle et le fournisseur d'IA, si elle a réussi ou
   l'erreur, sa durée et sa taille en tokens. Jamais le portefeuille, une adresse
@@ -628,7 +668,17 @@ Cuvissimo AI seulement quand elles ne peuvent pas répondre.
   métadonnées), le texte reconnu par l'appareil et les vins lus, gardés de la même
   façon pour améliorer la lecture.
   Elles ne sont pas liées à votre portefeuille et sont effacées après 30 jours.
-  Les installations depuis l'App Store ne sont jamais gardées.
+- **Échantillons des installations des stores (selon votre choix)** : pour améliorer
+  la lecture des étiquettes, le serveur garde aussi un échantillon des requêtes des
+  installations App Store et Google Play dont l'utilisateur laisse activée l'option
+  **Aider à améliorer la lecture des étiquettes** (Réglages › IA, activée par défaut,
+  conservée sur l'appareil seulement) : toutes les requêtes qui ont échoué et environ 5 %
+  des autres, au plus 50 par jour. Chacune est la photo de l'étiquette ou de la carte des
+  vins sans ses métadonnées, la requête telle qu'envoyée et la réponse de l'IA. Rien de
+  ce qui est gardé n'est lié à vous : ni portefeuille, ni compte, ni identifiant
+  d'appareil, ni adresse, ni lieu. Gardé 30 jours, puis effacé. Cuvissimo AI n'utilise que
+  des fournisseurs d'IA qui ne gardent rien et n'entraînent rien. Désactivez l'option et
+  rien n'est gardé ; les versions qui n'envoient pas votre choix ne sont jamais gardées.
 - **Les crédits offerts, une fois par appareil** : pour ne les offrir
   qu'une fois, l'app demande au système de se porter garant, seulement quand
   votre portefeuille est créé :
@@ -645,11 +695,21 @@ Cuvissimo AI seulement quand elles ne peuvent pas répondre.
     change.
 
   Aucune de ces vérifications ne concerne votre cave.
+- **Acheter des crédits (Apple, dès la version 2.1)** : les abonnements et les
+  packs de crédits de Cuvissimo AI s'achètent dans l'App Store, selon la
+  politique d'Apple. Pour ajouter les crédits, l'app envoie au serveur la
+  transaction signée par Apple (le produit, ses dates et les numéros de
+  transaction d'Apple). Le serveur vérifie la signature d'Apple et ne garde,
+  avec votre portefeuille, qu'une forme brouillée (un hachage) des numéros de
+  transaction, le produit, les crédits et les dates de la période payée. Jamais
+  votre compte Apple, votre nom, le prix ou votre pays. Si un achat est
+  remboursé, l'app ou Apple le dit au serveur, qui reprend les crédits.
 
 ### Cuvissimo à vie et l'essai gratuit
 
 Cuvissimo s'essaie gratuitement pendant 14 jours ; Cuvissimo à vie s'achète ensuite
-une seule fois, dans l'app, sans abonnement. L'essai et l'achat passent par
+une seule fois, dans l'app, ou (dès la version 2.1) un abonnement Cuvissimo AI,
+ci-dessus, inclut l'app tant qu'il est actif. L'essai et l'achat passent par
 l'App Store (l'achat intégré d'Apple) ou Google Play (Google Play Billing),
 selon leurs politiques : Apple ou Google encaissent le paiement et disent à
 l'app ce que votre compte du store possède. L'app le lit sur l'appareil. Ce
