@@ -1,7 +1,7 @@
 # Terms of use · Conditions d'utilisation
 
 > **DRAFT, NOT YET PUBLISHED · BROUILLON, PAS ENCORE PUBLIÉ.** Parts in
-> **[OWNER TO DECIDE]** are open. · Les parties en **[À DÉCIDER PAR LE
+> **[OWNER TO DECIDE]** are open (unused credits, place of jurisdiction). · Les parties en **[À DÉCIDER PAR LE
 > PROPRIÉTAIRE]** restent à décider.
 
 Effective date · Date d'effet : **[DATE]**
@@ -84,11 +84,12 @@ vous y fier.
 
 ## Governing law · Droit applicable
 
-**[OWNER TO DECIDE: Swiss law, and the place of jurisdiction. Mandatory consumer
-rights of your country are not affected.]**
+Swiss law applies, subject to the mandatory consumer protection of the law of the
+country where you live. Courts: **[OWNER TO DECIDE: place of jurisdiction]**.
 
-**[À DÉCIDER PAR LE PROPRIÉTAIRE : droit suisse, et for. Les droits impératifs
-des consommateurs de votre pays ne sont pas touchés.]**
+Le droit suisse s'applique, sous réserve des règles impératives de protection des
+consommateurs du pays où vous vivez. Tribunaux : **[À DÉCIDER PAR LE
+PROPRIÉTAIRE : for]**.
 
 ## Contact
 
