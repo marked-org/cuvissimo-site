@@ -15,17 +15,17 @@ bout en bout.
 
 **Your cellar belongs to you: export everything, any time.** · **Votre cave vous appartient : exportez tout, à tout moment.**
 
-## Try it free, then buy it once · Essai gratuit, puis un seul achat
+## Try it free, then buy it once or subscribe · Essai gratuit, puis un seul achat ou un abonnement
 
-On the App Store: 14 days free, with every feature. Then **Cuvissimo Lifetime**,
-one purchase, no subscription: the price is shown in the app and on the App
-Store, in your currency. Without it, nothing is deleted: Cuvissimo becomes
+On the App Store: 14 days free, with every feature. Then **Cuvissimo Lifetime**
+in one purchase, or a **Cuvissimo AI subscription** that includes the app: prices
+are shown in the app and on the App Store, in your currency. Without it, nothing is deleted: Cuvissimo becomes
 read-only (see, search, export and sync your cellar, open a bottle, write your
 tastings). On Google Play, Cuvissimo is free for now.
 
 Sur l'App Store : 14 jours gratuits, avec toutes les fonctions. Ensuite
-**Cuvissimo à vie**, un seul achat, sans abonnement : le prix est affiché dans
-l'app et sur l'App Store, dans votre devise. Sans lui, rien n'est effacé :
+**Cuvissimo à vie** en un seul achat, ou un **abonnement Cuvissimo AI** qui inclut
+l'app : les prix sont affichés dans l'app et sur l'App Store, dans votre devise. Sans lui, rien n'est effacé :
 Cuvissimo passe en lecture seule (voir, chercher, exporter et synchroniser votre
 cave, ouvrir une bouteille, écrire vos dégustations). Sur Google Play, Cuvissimo
 est gratuit pour le moment.
