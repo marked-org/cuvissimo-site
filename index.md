@@ -13,6 +13,8 @@ bouteille est rangée et quand l'ouvrir. Sans compte, sans publicité ; votre
 cave reste sur vos appareils, et la synchronisation entre eux est chiffrée de
 bout en bout.
 
+**Your cellar belongs to you: export everything, any time.** · **Votre cave vous appartient : exportez tout, à tout moment.**
+
 ## Try it free, then buy it once · Essai gratuit, puis un seul achat
 
 On the App Store: 14 days free, with every feature. Then **Cuvissimo Lifetime**,
@@ -33,7 +35,7 @@ est gratuit pour le moment.
 Cuvissimo AI reads the label, completes the wine from the web (grapes, drinking
 window, critics' scores, what to expect) and makes a studio image of the
 bottle. Free credits let you try it: 1 credit = 1 bottle, and 1 more per studio
-image kept. You choose: Cuvissimo AI, Apple Intelligence, your own keys
+image kept, or made past the free images. You choose: Cuvissimo AI, Apple Intelligence, your own keys
 (OpenRouter, Claude, Gemini…, you pay the service directly), or no AI at all,
 in Settings › AI. Only the wine's information and the label photo are sent,
 never your cellar. To give the free credits once per device, Apple's
@@ -43,7 +45,7 @@ the device are genuine; see the [privacy policy](privacy/).
 Cuvissimo AI lit l'étiquette, complète le vin depuis le web (cépages, fenêtre de
 dégustation, notes des critiques, à quoi s'attendre) et fait une image studio
 de la bouteille. Des crédits offerts permettent de l'essayer : 1 crédit =
-1 bouteille, et 1 de plus par image studio gardée. Vous choisissez : Cuvissimo AI,
+1 bouteille, et 1 de plus par image studio gardée, ou faite au-delà des images gratuites. Vous choisissez : Cuvissimo AI,
 Apple Intelligence, vos propres clés (OpenRouter, Claude, Gemini…, vous payez
 directement le service) ou pas d'IA du tout, dans Réglages › IA. Seules les
 informations du vin et la photo de l'étiquette sont envoyées, jamais votre
