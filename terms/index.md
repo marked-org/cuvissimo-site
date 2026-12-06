@@ -1,8 +1,6 @@
 # Terms of use · Conditions d'utilisation
 
-> **DRAFT, NOT YET PUBLISHED · BROUILLON, PAS ENCORE PUBLIÉ.** Parts in
-> **[OWNER TO DECIDE]** is still open (place of jurisdiction). · Ce qui est en **[À DÉCIDER PAR LE
-> PROPRIÉTAIRE]** reste à décider (for).
+> **DRAFT, NOT YET PUBLISHED · BROUILLON, PAS ENCORE PUBLIÉ.**
 
 Effective date · Date d'effet : **[date of publication · date de publication]**
 
@@ -111,11 +109,12 @@ vous y fier.
 ## Governing law · Droit applicable
 
 Swiss law applies, subject to the mandatory consumer protection of the law of the
-country where you live. Courts: **[OWNER TO DECIDE: place of jurisdiction]**.
+country where you live. Courts: Lausanne, Switzerland; as a consumer, you may also go to, and can only be sued
+before, the courts of your place of residence where the law provides it.
 
 Le droit suisse s'applique, sous réserve des règles impératives de protection des
-consommateurs du pays où vous vivez. Tribunaux : **[À DÉCIDER PAR LE
-PROPRIÉTAIRE : for]**.
+consommateurs du pays où vous vivez. For : Lausanne (Suisse) ; en tant que consommateur, vous pouvez aussi agir devant le
+tribunal de votre domicile, et ne pouvez être poursuivi que là, lorsque la loi le prévoit.
 
 ## Contact
 
